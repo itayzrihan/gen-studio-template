@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gen Studio series",
+  "type": "object",
+  "required": ["format", "title"],
+  "properties": {
+    "format": { "const": "gen-studio/1" },
+    "title": { "type": "string", "minLength": 1, "maxLength": 200 },
+    "subtitle": { "type": "string", "maxLength": 200 },
+    "letter": { "type": "string", "maxLength": 4 },
+    "color": { "type": "string", "pattern": "^(#[0-9a-fA-F]{6})?$" },
+    "characters": {
+      "type": "array",
+      "maxItems": 100,
+      "items": {
+        "type": "object",
+        "required": ["name", "sheet"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "localName": { "type": "string", "maxLength": 200 },
+          "sheet": { "type": "string", "description": "Path of the character sheet image" },
+          "description": { "type": "string", "maxLength": 8000 }
+        }
+      }
+    },
+    "places": { "$ref": "#/$defs/images" },
+    "objects": { "$ref": "#/$defs/images" }
+  },
+  "$defs": {
+    "images": {
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "required": ["name", "image"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "image": { "type": "string" },
+          "description": { "type": "string", "maxLength": 8000 }
+        }
+      }
+    }
+  }
+}

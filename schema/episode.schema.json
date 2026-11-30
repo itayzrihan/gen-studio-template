@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Gen Studio episode",
+  "type": "object",
+  "required": ["number", "title"],
+  "properties": {
+    "number": { "type": "string", "minLength": 1, "maxLength": 12 },
+    "title": { "type": "string", "minLength": 1, "maxLength": 300 },
+    "references": {
+      "type": "array",
+      "maxItems": 200,
+      "items": {
+        "type": "object",
+        "required": ["name", "image", "group"],
+        "properties": {
+          "name": { "type": "string", "minLength": 1, "maxLength": 200 },
+          "image": { "type": "string", "description": "Path inside the episode folder, such as references/bridge.png" },
+          "group": { "enum": ["character", "place", "object"] },
+          "description": { "type": "string", "maxLength": 8000 }
+        }
+      }
+    }
+  }
+}

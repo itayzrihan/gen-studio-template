@@ -1,0 +1,35 @@
+{
+  "format": "gen-studio/1",
+  "title": "Maya's Kite",
+  "subtitle": "A children's series",
+  "letter": "A",
+  "color": "#3fb8a8",
+  "characters": [
+    {
+      "name": "Maya",
+      "localName": "מאיה",
+      "sheet": "characters/maya.png",
+      "description": "A nine-year-old girl, short black hair with a yellow clip, green raincoat, white sneakers. Brave and curious."
+    },
+    {
+      "name": "Leo",
+      "localName": "ליאו",
+      "sheet": "characters/leo.png",
+      "description": "A ten-year-old boy, red curls, striped blue shirt, round glasses. Careful, loves birds."
+    }
+  ],
+  "places": [
+    {
+      "name": "Harbor hill",
+      "image": "places/harbor-hill.png",
+      "description": "A grassy hill above a small harbor, windy, late afternoon light."
+    }
+  ],
+  "objects": [
+    {
+      "name": "Red kite",
+      "image": "objects/red-kite.png",
+      "description": "Maya's diamond-shaped red kite with a long tail of blue ribbons."
+    }
+  ]
+}
